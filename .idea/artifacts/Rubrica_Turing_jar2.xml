@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Rubrica Turing:jar2">
+    <output-path>$PROJECT_DIR$/out/artifacts/Rubrica_Turing_jar2</output-path>
+    <root id="archive" name="Rubrica Turing.jar">
+      <element id="module-output" name="Rubrica Turing" />
+      <element id="extracted-dir" path="$USER_HOME$/Downloads/mysql-connector-j-9.7.0/mysql-connector-j-9.7.0/mysql-connector-j-9.7.0.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>
